@@ -27,7 +27,8 @@ Irish Water Website:
 1. https://www.water.ie/water-supply/water-quality/
 2. url: https://www.water.ie/water-supply/water-quality/results/?act=findAddress&lat=&long=&wq-address=Phibsborough 
        METHOD: GET
-       Response: 
+       -> Response: 
+
 
          `HTTP/1.1 302 Found`
          `Server: Roxen`
@@ -49,4 +50,5 @@ You are able to use the Location parameter in the response header to get the zon
           METHOD: GET
 
 GitHub:  https://github.com/codeforireland2/water_import
-Slack: link needed 
+
+Slack: https://codeforireland.slack.com/ 
