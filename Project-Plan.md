@@ -23,7 +23,15 @@ Start with the Dublin Area
 
 
 ## Important Links
+
+Email: transparentwater@codeforireland.com
+
+GitHub:  https://github.com/codeforireland2/water_import
+
+Slack: https://codeforireland.slack.com/ 
+
 Irish Water Website: 
+
 1. https://www.water.ie/water-supply/water-quality/
 2. url: https://www.water.ie/water-supply/water-quality/results/?act=findAddress&lat=&long=&wq-address=Phibsborough 
        METHOD: GET
@@ -49,6 +57,3 @@ You are able to use the Location parameter in the response header to get the zon
 3. url: https://www.water.ie/water-supply/water-quality/results/summary/allresults.xml?filter=1&wq-date-from=01-Jan-2017&wq-date-to=31-Dec-2017&wq-parameter=
           METHOD: GET
 
-GitHub:  https://github.com/codeforireland2/water_import
-
-Slack: https://codeforireland.slack.com/ 
