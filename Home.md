@@ -6,5 +6,5 @@ Water quality therefore is a key issue for citizens. There has been a major inve
 Who is this project for?: Anyone interested in water quality. TBC visitors to Irish Water website. This code could be given to Irish Water or other organisations to display on their website to improve the way they communicate.
 
 ## Useful Information
-[Project Plan](https://github.com/codeforireland2/water_import/wiki/Project-Plan)
-[Initial Data Sourcing](https://github.com/codeforireland2/water_import/wiki/Initial-Data-Sourcing)
+1. [Project Plan](https://github.com/codeforireland2/water_import/wiki/Project-Plan)
+2. [Initial Data Sourcing](https://github.com/codeforireland2/water_import/wiki/Initial-Data-Sourcing)
